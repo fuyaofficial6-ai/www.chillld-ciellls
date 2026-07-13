@@ -3,85 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Quiet Admiration</title>
+    <title>Archaeological Report: Project Muse-01</title>
     <style>
-        /* Mengatur tema warna dasar (Warm & Aesthetic) */
         body {
-            background-color: #f7f4eb; /* Warna krem hangat ala kertas tua */
-            color: #2c2a29; /* Warna font cokelat gelap lembut, gak sekaku hitam */
-            font-family: 'Georgia', serif; /* Font klasik, puitis, dan elegan */
+            background-color: #f5f2eb; /* Warna kertas kuno/ivory yang teduh */
+            color: #2b2b2b;
+            font-family: 'Georgia', serif; /* Font klasik ala jurnal ilmiah */
             display: flex;
-            flex-direction: column;
             align-items: center;
             justify-content: center;
             min-height: 100vh;
             margin: 0;
             padding: 20px;
+        }
+        .journal-container {
+            max-width: 550px;
+            padding: 40px;
+            border: 1px solid #d3cbb8;
+            background-color: #faf8f5; /* Efek lembar dokumen di dalam latar belakang */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+        .header {
             text-align: center;
-        }
-
-        .container {
-            max-width: 600px;
-            padding: 40px 20px;
-        }
-
-        /* Gaya Judul Utama */
-        h1 {
-            font-weight: normal;
-            font-size: 2.2rem;
-            letter-spacing: 2px;
+            border-bottom: 2px double #d3cbb8;
+            padding-bottom: 15px;
             margin-bottom: 30px;
-            color: #4a4740;
         }
-
-        /* Garis pembatas minimalis */
-        hr {
-            border: 0;
-            height: 1px;
-            background: #d1cbbd;
-            width: 50%;
-            margin: 20px auto;
-        }
-
-        /* Gaya Paragraf / Surat */
-        p {
+        .header h1 {
             font-size: 1.1rem;
-            line-height: 1.8;
-            font-style: italic;
-            color: #57544d;
-        }
-
-        /* Bagian pemutar musik pajangan */
-        .music-box {
-            margin-top: 40px;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            color: #8c8573;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #5c5543;
+            margin: 0;
             text-transform: uppercase;
+        }
+        .meta-info {
+            font-family: sans-serif;
+            font-size: 0.75rem;
+            color: #8c8269;
+            margin-top: 5px;
+            letter-spacing: 1px;
+        }
+        .section-title {
+            font-size: 0.85rem;
+            font-weight: bold;
+            font-family: sans-serif;
+            letter-spacing: 1.5px;
+            color: #7a6f56;
+            margin-top: 25px;
+            margin-bottom: 8px;
+        }
+        p {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            text-align: justify;
+            margin: 0 0 15px 0;
+            color: #3a3a3a;
+        }
+        .footer-note {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #8c8269;
+            border-top: 1px dashed #d3cbb8;
+            padding-top: 20px;
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <!-- Judul halaman -->
-        <h1>To the one who outshines the sun.</h1>
-        
-        <hr>
+    <div class="journal-container">
+        <div class="header">
+            <h1>ARCHAEOLOGICAL REPORT</h1>
+            <div class="meta-info">CODE: MUSE-01 // CLASSIFIED DOCUMENT</div>
+        </div>
 
-        <!-- Isi pesan lo (bisa diganti sesuka hati) -->
+        <div class="section-title">[ I. IDENTIFIKASI TEMUAN ]</div>
         <p>
-            "Ada keindahan yang gak perlu banyak suara buat disadari. 
-            Sama kayak melodi-melodi pelan yang biasa lo dengerin di malam hari, 
-            kehadiran lo di koridor sekolah itu selalu punya cara sendiri 
-            buat bikin dunia sekitar jadi terasa jauh lebih tenang."
+            Berdasarkan pengamatan visual berkala di koridor sekolah, telah diidentifikasi sebuah presensi dengan tingkat simetri dan daya tarik yang luar biasa. Subjek tidak membutuhkan ornamen atau perhatian berlebih untuk memancarkan pesonanya—sebuah karakteristik langka yang hanya dimiliki oleh mahakarya sejati dari peradaban yang paling indah.
         </p>
 
-        <hr>
+        <div class="section-title">[ II. ANALISIS ARTEFAK ]</div>
+        <p>
+            Setiap kali subjek melintas atau sekadar tersenyum tipis, terdapat efek riak yang menenangkan di area sekitarnya. Pengamat menyimpulkan bahwa senyuman tersebut memiliki nilai historis yang tinggi, sanggup memperbaiki suasana hari dan meruntuhkan kepenatan jam pelajaran yang paling berantakan sekalipun.
+        </p>
 
-        <!-- Sentuhan detail untuk selera musiknya -->
-        <div class="music-box">
-            Now Playing: Pink + White — Frank Ocean
+        <div class="section-title">[ III. KESIMPULAN JURNAL ]</div>
+        <p>
+            Penelitian ini tidak membutuhkan ekskavasi lebih dalam atau validasi lebih lanjut. Mengetahui bahwa mahakarya ini ada dan dapat diamati dari kejauhan sudah lebih dari cukup untuk melengkapi catatan penjelajahan ini. Tetaplah menjadi alasan runtuhnya logika para pengamat, ya.
+        </p>
+
+        <div class="footer-note">
+            *Catatan: Dokumen ini ditulis untuk seseorang yang mungkin tidak akan pernah membacanya.*
         </div>
     </div>
 
